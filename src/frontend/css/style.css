@@ -1,0 +1,323 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* Bienvenida */
+.bienvenida-bg {
+    min-height: 100vh;
+    width: 100vw;
+    background: #a31222 url('../img/bus-ilustracion.png') no-repeat right bottom;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.bienvenida-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px 32px 0 24px;
+}
+.logo-movicundi {
+    background: #fff;
+    border-radius: 6px;
+    padding: 2px 14px 2px 10px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    color: #a31222;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.logo-movicundi img {
+    height: 28px;
+    margin-right: 8px;
+}
+.bienvenida-header-btns {
+    display: flex;
+    gap: 10px;
+}
+.btn-header {
+    background: #fff;
+    color: #a31222;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 22px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.btn-header:hover {
+    background: #e5e5e5;
+}
+.bienvenida-main {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 36px;
+    margin-left: 40px;
+    position: relative;
+    z-index: 2;
+}
+.bienvenida-titulo {
+    color: #a31222;
+    background: #fff;
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    line-height: 1.1;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.bienvenida-descripcion {
+    background: #a31222;
+    color: #fff;
+    border-radius: 8px;
+    padding: 18px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 22px;
+    max-width: 410px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* Login y Registro */
+.login-bg, .registro-bg {
+    background: #a31222;
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-container, .registro-container {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 36px 32px 36px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 320px;
+    max-width: 95vw;
+}
+.login-container h2, .registro-container h2 {
+    color: #a31222;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    margin-top: 0;
+    text-align: center;
+}
+.login-container form, .registro-container form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.login-container input, .registro-container input {
+    background: #e0e0e0;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    outline: none;
+}
+.login-container button, .registro-container button {
+    background: #a31222;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+.login-container button:hover, .registro-container button:hover {
+    background: #7d0e1a;
+}
+
+/* Dashboard */
+.dashboard-bg {
+    display: flex;
+    min-height: 100vh;
+    background: #ededed;
+}
+.sidebar {
+    background: #a31222;
+    width: 80px;
+    min-width: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 0;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.sidebar-logo img {
+    width: 40px;
+    margin-bottom: 40px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    width: 100%;
+}
+.sidebar-btn {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.6rem;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.sidebar-btn.active, .sidebar-btn:hover {
+    background: #fff;
+    color: #a31222;
+}
+.dashboard-main {
+    flex: 1;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+}
+.dashboard-header h2 {
+    margin: 0 0 24px 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #a31222;
+}
+.dashboard-content {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+.dashboard-row {
+    display: flex;
+    gap: 28px;
+}
+.dashboard-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    padding: 24px 28px;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+.calendar-card {
+    max-width: 340px;
+}
+.calendar-header {
+    font-weight: 600;
+    color: #a31222;
+    margin-bottom: 10px;
+}
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    font-size: 0.95rem;
+    color: #a31222;
+}
+.viajes-card {
+    max-width: 240px;
+    align-items: center;
+    justify-content: center;
+}
+.viajes-numero {
+    font-size: 3.5rem;
+    color: #a31222;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 18px;
+}
+.reportes-card {
+    flex: 2;
+    margin-right: 28px;
+}
+.reportes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+.btn-nuevo-reporte {
+    background: #a31222;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+.btn-nuevo-reporte:hover {
+    background: #7d0e1a;
+}
+.reporte-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.reporte-item {
+    background: #ededed;
+    border-radius: 8px;
+    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    color: #a31222;
+    font-weight: 500;
+}
+.estadistica-card {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.estadistica-placeholder {
+    width: 100%;
+    height: 100px;
+    background: #ededed;
+    border-radius: 8px;
+    margin-top: 18px;
+}
+@media (max-width: 1100px) {
+    .dashboard-row {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .reportes-card {
+        margin-right: 0;
+    }
+}
+@media (max-width: 700px) {
+    .dashboard-main {
+        padding: 18px 4vw;
+    }
+    .dashboard-header h2 {
+        font-size: 1.3rem;
+    }
+}
