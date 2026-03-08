@@ -24,7 +24,7 @@ Con **MoviCundi** se busca ofrecer un sistema accesible que muestre información
 2. Aslhy Nicol Casteblanco Jimenez
 3. Cielo Alexandra Rodríguez Pardo 
 4. Sarah Sofía Castro Rodríguez 
-5. Laura Juliana Orejuela Trujillo
+
 
 ## ⚙️ Instrucciones de instalación y uso
 
@@ -179,4 +179,5 @@ Nombre de la ruta: Calle 80
 - Opción para **crear reportes** indicando ruta, descripción y estado.  
 - Vista de **tabla con reportes** registrados (similar al CLI, pero visual).  
 - Listado de usuarios y rutas.  
+
 - Botones para **exportar reportes en JSON y CSV**.
